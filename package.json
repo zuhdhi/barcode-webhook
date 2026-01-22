@@ -12,7 +12,7 @@
     "@canvas-fonts/arial": "^1.0.4",
     "bwip-js": "^4.7.0",
     "canvas": "^3.2.0",
-    "next": "15.5.5",
+    "next": "15.5.9",
     "react": "19.1.0",
     "react-dom": "19.1.0"
   },
